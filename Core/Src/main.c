@@ -124,8 +124,6 @@ int main(void)
 
     /* USER CODE BEGIN 3 */
  			RunStateMachine(&syscontroller);
- 			HAL_Delay(1000);
-
   }
   /* USER CODE END 3 */
 }
